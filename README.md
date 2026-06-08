@@ -5,6 +5,8 @@ Petit délire en React + TypeScript avec Vite : j'ai refait une page d'accueil s
 L'idée vient du projet culte Google Gravity de Mr.doob :
 https://mrdoob.com/projects/chromeexperiments/google-gravity/
 
+merci Théo :)
+
 
 ## Comment ça marche
 
