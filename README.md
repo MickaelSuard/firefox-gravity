@@ -17,6 +17,11 @@ J'ai aussi ajouté quelques détails pour que ça soit plus agréable :
 - les blocs ne tombent qu'après la première recherche ;
 - les articles commencent avec un léger angle pour éviter une chute trop droite ;
 
+
+## Lien
+
+https://mickaelsuard.github.io/firefox-gravity/
+
 ## Lancer le projet
 
 ```bash
